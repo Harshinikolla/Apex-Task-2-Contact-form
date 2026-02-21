@@ -1,0 +1,75 @@
+📩 Contact Form Website
+📌 Project Description
+
+This project is a simple and responsive Contact Form Website developed using HTML, CSS, and JavaScript. It allows users to enter their details such as name, email, phone number, and message.
+
+The form also includes basic validation using JavaScript.
+
+This project is created as part of my Web Development Internship practice.
+
+🚀 Features
+
+Responsive Contact Form
+
+User-friendly interface
+
+Form validation using JavaScript
+
+Clean and simple design
+
+Footer section
+
+🛠️ Technologies Used
+
+HTML5
+
+CSS3
+
+JavaScript
+
+📂 Project Structure
+Contact-Form/
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+▶️ How to Run
+
+Download or Clone the repository
+
+Open the project folder
+
+Double click on index.html
+
+The Contact Form will open in your browser
+
+📸 Output
+
+Users can enter:
+
+Name
+
+Email
+
+Phone Number
+
+Message
+
+After clicking Submit, form validation will work.
+
+🎯 Learning Outcome
+
+From this project, I learned:
+
+How to create forms using HTML
+
+How to design using CSS
+
+How to validate forms using JavaScript
+
+How to create responsive layouts
+
+👩‍💻 Author
+Harshini
+Web Development Intern
